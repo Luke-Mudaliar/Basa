@@ -1,0 +1,171 @@
+{
+  "theme": "LIGHT",
+  "archetype": "1_Organic_Earthy",
+  "design_philosophy": {
+    "emotion": "Peaceful, restorative, grounded, and professional. BASA should feel like a sanctuary for both work (training) and rest (retreat).",
+    "vibe": "Earthy, matte, physical, elegant.",
+    "core_principles": [
+      "Generous negative space to simulate breathing room.",
+      "Large, high-quality scenic imagery of the retreat center with minimal copy.",
+      "Calm, editorial typography (Serif headings + Sans body).",
+      "Soft neutral palettes with nature-forward accents.",
+      "Subtle momentum scrolling for a premium feel."
+    ]
+  },
+  "colors": {
+    "background": {
+      "primary": "#F9F6F0",
+      "secondary": "#EAE7E0",
+      "glass": "rgba(249, 246, 240, 0.7)"
+    },
+    "text": {
+      "primary": "#1C3325",
+      "secondary": "#4A524C",
+      "muted": "#758078",
+      "inverse": "#F9F6F0"
+    },
+    "accent": {
+      "primary": "#5B7B53",
+      "primary_hover": "#476141",
+      "secondary": "#C86B52",
+      "secondary_hover": "#B35A43"
+    },
+    "border": {
+      "default": "#D1CEC7",
+      "focus": "#5B7B53"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "'Cormorant Garamond', serif",
+      "body": "'Figtree', sans-serif"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl+ tracking-tighter leading-none font-medium",
+      "h2": "text-4xl md:text-5xl tracking-tight leading-tight font-medium",
+      "h3": "text-2xl md:text-3xl tracking-tight leading-snug font-medium",
+      "h4": "text-xl font-medium",
+      "body": "text-base md:text-lg leading-relaxed text-secondary",
+      "small": "text-sm tracking-wide uppercase text-muted",
+      "overline": "text-xs tracking-[0.2em] uppercase font-bold text-accent-secondary"
+    },
+    "rules": [
+      "Headings strictly use Cormorant Garamond.",
+      "Body text strictly uses Figtree.",
+      "Do NOT use 'Inter', 'Roboto', 'Open Sans'.",
+      "Overlines must be uppercase with wide letter spacing."
+    ]
+  },
+  "layout_spacing": {
+    "container": "max-w-7xl mx-auto px-6 md:px-12 lg:px-24",
+    "section_padding": "py-24 md:py-32",
+    "gap": {
+      "small": "gap-4",
+      "medium": "gap-8",
+      "large": "gap-12 md:gap-24"
+    },
+    "grid_strategy": "Bento Grid (Mode A) for Facilities to create visual tension. Asymmetrical split-screen for About section."
+  },
+  "components": {
+    "header": {
+      "style": "Crystal Glassmorphism",
+      "classes": "fixed top-0 w-full z-50 backdrop-blur-xl bg-[#F9F6F0]/70 border-b border-black/5 transition-all duration-300",
+      "instructions": "Ensure header is accessible and readable over all sections."
+    },
+    "hero": {
+      "style": "Immersive Full-Bleed Image",
+      "classes": "relative h-[90vh] min-h-[600px] w-full flex flex-col justify-end pb-24 px-6 md:px-12",
+      "overlay": "bg-gradient-to-t from-[#1C3325]/80 via-[#1C3325]/40 to-transparent",
+      "text_alignment": "left"
+    },
+    "buttons": {
+      "primary": "bg-[#5B7B53] text-[#F9F6F0] px-8 py-4 rounded-none hover:bg-[#476141] transition-colors duration-300 font-medium text-lg",
+      "secondary": "bg-transparent border border-[#5B7B53] text-[#5B7B53] px-8 py-4 rounded-none hover:bg-[#5B7B53] hover:text-[#F9F6F0] transition-colors duration-300 font-medium text-lg",
+      "ghost": "bg-transparent text-[#1C3325] hover:text-[#5B7B53] underline underline-offset-4 decoration-1 transition-all"
+    },
+    "forms": {
+      "input": "bg-transparent border-b border-[#D1CEC7] rounded-none px-0 py-3 focus:border-[#5B7B53] focus:ring-0 outline-none text-[#1C3325] placeholder-[#758078] transition-colors",
+      "label": "text-sm text-[#4A524C] font-medium"
+    },
+    "cards": {
+      "bento": "relative overflow-hidden group rounded-none",
+      "hover_effect": "image scales up slightly on hover, overlay darkens, text slides up"
+    }
+  },
+  "media": {
+    "images": [
+      {
+        "id": "hero_exterior",
+        "category": "hero",
+        "url": "https://static.prod-images.emergentagent.com/jobs/057f2505-18c3-4d8e-bb5b-eb82e239ab99/images/45caebf62d37fa38b93bf183481f5bee5a04c4f922b742ae7ed8c1927bfbfa33.png",
+        "description": "Wide-angle architectural photograph of a beautiful, modern three-story retreat and training center building surrounded by lush green nature."
+      },
+      {
+        "id": "building_exterior_alt",
+        "category": "about",
+        "url": "https://static.prod-images.emergentagent.com/jobs/057f2505-18c3-4d8e-bb5b-eb82e239ab99/images/bd088fa4b9c18810f8af1b421dee212153e19fdf2866f1c6f8331b37ad804c00.png",
+        "description": "Large modern three-story building architecture surrounded by trees and nature, viewed from outside."
+      },
+      {
+        "id": "conference_hall",
+        "category": "facilities",
+        "url": "https://static.prod-images.emergentagent.com/jobs/057f2505-18c3-4d8e-bb5b-eb82e239ab99/images/56f1c8d7a83eadfd05e3fc0f849226be1265d4047dfb1b1b27bd5a365579a403.png",
+        "description": "Modern, fully air-conditioned conference hall for 40 people."
+      },
+      {
+        "id": "boarding_room",
+        "category": "facilities",
+        "url": "https://static.prod-images.emergentagent.com/jobs/057f2505-18c3-4d8e-bb5b-eb82e239ab99/images/54cba81ee3b50d8a7b106a920865ca184c4df2175ae334e5ad9653f95bfe5acb.png",
+        "description": "Cozy and well-furnished bedroom in a retreat center."
+      },
+      {
+        "id": "dining_area",
+        "category": "facilities",
+        "url": "https://static.prod-images.emergentagent.com/jobs/057f2505-18c3-4d8e-bb5b-eb82e239ab99/images/f7a006da99a128dfc6f934098d7ea92635c659abca30d5b04b9e3b86cbac2b12.png",
+        "description": "Beautiful modern retreat center dining area, long wooden tables."
+      },
+      {
+        "id": "team_retreat_1",
+        "category": "gallery",
+        "url": "https://images.unsplash.com/photo-1543858828-7cf1a9beb95c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwyfHxjb3Jwb3JhdGUlMjB0ZWFtJTIwYnVpbGRpbmclMjByZXRyZWF0JTIwbmF0dXJlfGVufDB8fHx8MTc4MDA0MzYyN3ww&ixlib=rb-4.1.0&q=85",
+        "description": "People standing on seashore while raising hands, signifying team building."
+      },
+      {
+        "id": "team_retreat_2",
+        "category": "gallery",
+        "url": "https://images.unsplash.com/photo-1743687034924-77e449e8ba9f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHw0fHxjb3Jwb3JhdGUlMjB0ZWFtJTIwYnVpbGRpbmclMjByZXRyZWF0JTIwbmF0dXJlfGVufDB8fHx8MTc4MDA0MzYyN3ww&ixlib=rb-4.1.0&q=85",
+        "description": "A group poses for a photo outdoors."
+      },
+      {
+        "id": "logo",
+        "category": "brand",
+        "url": "https://images.unsplash.com/photo-1547575824-440930b53b4d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwbGVhZiUyMG5hdHVyZSUyMGxvZ28lMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzgwMDQzNjQzfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Minimalist green leaf, to be used as a logo/icon for BASA if needed."
+      }
+    ]
+  },
+  "animation_motion": {
+    "libraries_required": [
+      "framer-motion",
+      "lenis"
+    ],
+    "rules": [
+      "Use lenis for smooth scrolling site-wide.",
+      "Implement subtle fade-up and slide-up animations for text appearing on scroll.",
+      "Image containers should have a slight parallax effect or a slow scale transform on hover."
+    ]
+  },
+  "icons": {
+    "library": "lucide-react",
+    "usage": "Use sparingly. Primarily in the 'Facilities' list or 'Contact' section. Stroke width 1.5, color #5B7B53."
+  },
+  "instructions_to_main_agent": [
+    "Install 'framer-motion', 'lenis', 'lucide-react', and required Shadcn components (form, input, textarea, select, button).",
+    "Configure Tailwind with the colors and fonts provided above. Add @import for 'Cormorant Garamond' and 'Figtree' from Google Fonts in your CSS.",
+    "Ensure all semantic HTML is used. Grid items must be direct children of the grid container.",
+    "Do not use card components with heavy borders/shadows. Use flat, earthy, borderless styles or 1px subtle borders.",
+    "The Hero section must utilize the 'hero_exterior' image with a bottom-to-top dark gradient overlay for text readability.",
+    "The Booking form should use Shadcn UI but be heavily customized to remove standard borders and shadows, relying on bottom-borders and background colors matching the Earthy theme.",
+    "Include 'data-testid' on all interactive elements like buttons and form inputs."
+  ]
+}
