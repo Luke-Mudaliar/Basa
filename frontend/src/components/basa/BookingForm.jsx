@@ -146,6 +146,7 @@ export default function BookingForm() {
             <form
               data-testid="booking-form"
               onSubmit={submit}
+              noValidate
               className="bg-basa-bg p-8 md:p-12 border border-basa-border"
             >
               <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
